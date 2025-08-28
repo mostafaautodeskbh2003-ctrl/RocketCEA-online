@@ -1,0 +1,8 @@
+image: gitpod/workspace-full
+tasks:
+  - init: |
+      sudo apt update
+      sudo apt install -y python3-pip
+      pip3 install rocketcea
+    command: |
+      python3 -c "from rocketcea.cea_obj import CEA_Obj; print('RocketCEA is ready!')"
